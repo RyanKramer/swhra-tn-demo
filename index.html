@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Southwest Human Resource Agency (SWHRA) — Accessible West Tennessee Services Prototype</title>
+  <meta name="description" content="WCAG 2.1 AA accessible website prototype for Southwest Human Resource Agency serving Chester, Decatur, Hardeman, Hardin, Haywood, Henderson, Madison, and McNairy Counties in West Tennessee.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip">Skip to main content</a>
+
+  <div class="a11y-bar" role="region" aria-label="Accessibility and language controls">
+    <div class="container a11y-bar-inner">
+      <div class="a11y-brand-note">
+        <span class="badge-pill" aria-hidden="true">WCAG 2.1 AA</span>
+        <span data-i18n="proto_note">Live Accessible Prototype for SWHRA — Built by DynamicDuo LLC</span>
+      </div>
+      <div class="a11y-controls" role="group" aria-label="Display and language preferences">
+        <div class="control-group" role="group" aria-label="Text size">
+          <span class="control-label" data-i18n="text_size">Text:</span>
+          <button type="button" class="a11y-btn" data-size="100" aria-pressed="true" aria-label="Normal text size">A</button>
+          <button type="button" class="a11y-btn" data-size="112" aria-pressed="false" aria-label="Large text size">A+</button>
+          <button type="button" class="a11y-btn" data-size="125" aria-pressed="false" aria-label="Extra large text size">A++</button>
+        </div>
+        <button type="button" id="toggle-contrast" class="a11y-btn" aria-pressed="false" data-i18n="high_contrast">High Contrast</button>
+        <button type="button" id="toggle-motion" class="a11y-btn" aria-pressed="false" data-i18n="reduce_motion">Reduce Motion</button>
+        <div class="control-group" role="group" aria-label="Language selection">
+          <button type="button" class="a11y-btn lang-btn" data-lang="en" aria-pressed="true">English</button>
+          <button type="button" class="a11y-btn lang-btn" data-lang="es" aria-pressed="false" lang="es">Español</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Southwest Human Resource Agency Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="38" height="38" viewBox="0 0 38 38" fill="none" focusable="false">
+            <rect width="38" height="38" rx="9" fill="#1B4332"/>
+            <path d="M19 8C13.5 8 9 12.2 9 17.5C9 23.8 19 30.5 19 30.5C19 30.5 29 23.8 29 17.5C29 12.2 24.5 8 19 8Z" stroke="#FAF7F2" stroke-width="2.2"/>
+            <circle cx="19" cy="17" r="3.5" fill="#E07A5F"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">Southwest Human Resource Agency</span>
+          <span class="brand-sub" data-i18n="motto">Providing the needs of our people · West Tennessee</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        <span data-i18n="menu">Menu</span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#find-help" data-i18n="nav_programs">Find Help</a></li>
+          <li><a href="#online-forms" data-i18n="nav_forms">Online Forms</a></li>
+          <li><a href="#documents" data-i18n="nav_docs">Documents</a></li>
+          <li><a href="#cms-preview" data-i18n="nav_cms">Staff CMS</a></li>
+          <li><a href="#notices" data-i18n="nav_notices">Notices &amp; Board</a></li>
+          <li><a href="tel:18003726013" class="nav-phone-cta">(800) 372-6013</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="hero" id="top" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero_eyebrow">Serving 8 Core Counties in Southwest Tennessee</p>
+          <h1 id="hero-heading" data-i18n="hero_title">Every person needs help — every person can help.</h1>
+          <p class="hero-lead" data-i18n="hero_lead">
+            Southwest Human Resource Agency connects families, seniors, and individuals across Chester, Decatur, Hardeman, Hardin, Haywood, Henderson, Madison, and McNairy Counties with energy assistance, Head Start, rural transit, nutrition, and community services.
+          </p>
+          <div class="hero-actions">
+            <a href="#find-help" class="btn btn-primary" data-i18n="cta_find">Find Services in Your County</a>
+            <a href="#online-forms" class="btn btn-secondary" data-i18n="cta_ride">Request a Transit Ride or Callback</a>
+          </div>
+          <p class="hero-hotline">
+            <strong data-i18n="need_now">Need assistance by phone?</strong>
+            <span data-i18n="call_hq">Call Central Office in Henderson:</span>
+            <a href="tel:17319895111">(731) 989-5111</a> · <span data-i18n="toll_free">Toll-Free:</span> <a href="tel:18003726013">(800) 372-6013</a>
+          </p>
+        </div>
+
+        <aside class="hero-impact" aria-labelledby="impact-heading">
+          <h2 id="impact-heading" class="impact-title" data-i18n="impact_heading">Community Impact Across West Tennessee</h2>
+          <p class="impact-note" data-i18n="impact_note">Published SWHRA service milestones:</p>
+          <dl class="impact-stats">
+            <div class="stat-card">
+              <dt data-i18n="stat_meals">Meals Provided</dt>
+              <dd>1,065,513</dd>
+            </div>
+            <div class="stat-card">
+              <dt data-i18n="stat_rides">Rural Transit Rides Given</dt>
+              <dd>101,839</dd>
+            </div>
+            <div class="stat-card">
+              <dt data-i18n="stat_headstart">Head Start Children Served</dt>
+              <dd>497</dd>
+            </div>
+            <div class="stat-card">
+              <dt data-i18n="stat_counties">Core Counties Served</dt>
+              <dd>8</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="find-help" aria-labelledby="finder-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="finder_eyebrow">Programs &amp; Local Offices</p>
+          <h2 id="finder-heading" data-i18n="finder_title">Find Help in Your County</h2>
+          <p class="section-desc" data-i18n="finder_desc">
+            Select your West Tennessee county to view your local Community Service Center address and phone number, then filter programs by need.
+          </p>
+        </div>
+
+        <div class="filter-panel" role="region" aria-label="County and program filters">
+          <div class="county-selector">
+            <span class="filter-label" id="county-group-label" data-i18n="select_county">1. Choose Your County:</span>
+            <div class="pill-group" role="group" aria-labelledby="county-group-label" id="county-buttons">
+              <button type="button" class="pill-btn active" data-county="all" aria-pressed="true">All 8 Counties</button>
+              <button type="button" class="pill-btn" data-county="chester" aria-pressed="false">Chester</button>
+              <button type="button" class="pill-btn" data-county="decatur" aria-pressed="false">Decatur</button>
+              <button type="button" class="pill-btn" data-county="hardeman" aria-pressed="false">Hardeman</button>
+              <button type="button" class="pill-btn" data-county="hardin" aria-pressed="false">Hardin</button>
+              <button type="button" class="pill-btn" data-county="haywood" aria-pressed="false">Haywood</button>
+              <button type="button" class="pill-btn" data-county="henderson" aria-pressed="false">Henderson</button>
+              <button type="button" class="pill-btn" data-county="madison" aria-pressed="false">Madison</button>
+              <button type="button" class="pill-btn" data-county="mcnairy" aria-pressed="false">McNairy</button>
+            </div>
+          </div>
+
+          <div class="search-category-row">
+            <div class="search-field">
+              <label for="program-search" data-i18n="search_label">2. Search Programs or Keywords</label>
+              <input type="search" id="program-search" placeholder="e.g., utility bill, Head Start, meals, bus ride, weatherization..." autocomplete="off">
+            </div>
+            <div class="category-field">
+              <label for="category-select" data-i18n="category_label">3. Service Category</label>
+              <select id="category-select">
+                <option value="all">All Service Categories</option>
+                <option value="energy">Energy, Housing &amp; Emergency Aid</option>
+                <option value="family">Children &amp; Family Services</option>
+                <option value="transit">Rural Public Transportation</option>
+                <option value="seniors">Seniors, Nutrition &amp; Homemaker</option>
+                <option value="community">Employment, Volunteer &amp; Community</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div id="county-office-card" class="county-office-card" aria-live="polite"></div>
+        <p id="program-count" class="result-count" aria-live="polite"></p>
+        <div id="program-grid" class="program-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="online-forms" aria-labelledby="forms-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="forms_eyebrow">Accessible Digital Forms</p>
+          <h2 id="forms-heading" data-i18n="forms_title">Online Service &amp; Transit Request Forms</h2>
+          <p class="section-desc" data-i18n="forms_desc">
+            Replacing legacy third-party form embeds with native WCAG 2.1 AA forms featuring explicit labels, keyboard navigation, inline error guidance, and screen-reader announcements.
+          </p>
+        </div>
+
+        <div class="form-shell">
+          <div class="tablist" role="tablist" aria-label="Choose an online form">
+            <button type="button" role="tab" id="tab-inquiry" aria-selected="true" aria-controls="panel-inquiry" class="tab-btn active" data-i18n="tab_inquiry">Service Inquiry</button>
+            <button type="button" role="tab" id="tab-transit" aria-selected="false" aria-controls="panel-transit" class="tab-btn" tabindex="-1" data-i18n="tab_transit">Rural Transit Ride Request</button>
+            <button type="button" role="tab" id="tab-feedback" aria-selected="false" aria-controls="panel-feedback" class="tab-btn" tabindex="-1" data-i18n="tab_feedback">Comments or Concerns</button>
+          </div>
+
+          <div id="panel-inquiry" role="tabpanel" aria-labelledby="tab-inquiry" class="tab-panel">
+            <form id="swhra-form" novalidate>
+              <div id="form-error-summary" class="error-summary" role="alert" tabindex="-1" hidden></div>
+              <div id="form-success" class="success-banner" role="status" aria-live="polite" hidden></div>
+
+              <p class="form-required-note"><span aria-hidden="true">*</span> <span data-i18n="required_note">Indicates a required field. (Interactive prototype — no personal data is transmitted.)</span></p>
+
+              <div class="form-grid">
+                <div class="field">
+                  <label for="f-name" data-i18n="label_name">Full Name *</label>
+                  <input type="text" id="f-name" name="name" required autocomplete="name" aria-describedby="f-name-hint f-name-err">
+                  <span id="f-name-hint" class="field-hint">Enter your first and last name.</span>
+                  <span id="f-name-err" class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="field">
+                  <label for="f-phone" data-i18n="label_phone">Phone Number *</label>
+                  <input type="tel" id="f-phone" name="phone" required autocomplete="tel" placeholder="(731) 555-0199" aria-describedby="f-phone-hint f-phone-err">
+                  <span id="f-phone-hint" class="field-hint">10-digit phone number for callback.</span>
+                  <span id="f-phone-err" class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="field">
+                  <label for="f-county" data-i18n="label_county">County of Residence *</label>
+                  <select id="f-county" name="county" required aria-describedby="f-county-err">
+                    <option value="">-- Select your county --</option>
+                    <option value="Chester">Chester County</option>
+                    <option value="Decatur">Decatur County</option>
+                    <option value="Hardeman">Hardeman County</option>
+                    <option value="Hardin">Hardin County</option>
+                    <option value="Haywood">Haywood County</option>
+                    <option value="Henderson">Henderson County</option>
+                    <option value="Madison">Madison County</option>
+                    <option value="McNairy">McNairy County</option>
+                  </select>
+                  <span id="f-county-err" class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="field">
+                  <label for="f-program" data-i18n="label_program">Program of Interest *</label>
+                  <select id="f-program" name="program" required aria-describedby="f-program-err">
+                    <option value="">-- Choose a program --</option>
+                    <option value="LIHEAP">Energy Assistance (LIHEAP)</option>
+                    <option value="Head Start">Head Start / Early Childhood</option>
+                    <option value="Transportation">Rural Public Transportation</option>
+                    <option value="Weatherization">Weatherization / Emergency Repair</option>
+                    <option value="Nutrition">Meals on Wheels / Nutrition</option>
+                    <option value="Homemaker">Help at Home (Homemaker)</option>
+                    <option value="Rent/Utility">Emergency Rent &amp; Utility Program</option>
+                    <option value="Other">General Information &amp; Referral</option>
+                  </select>
+                  <span id="f-program-err" class="field-error" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="f-notes" data-i18n="label_notes">How can SWHRA help you?</label>
+                <textarea id="f-notes" name="notes" rows="3" aria-describedby="f-notes-hint"></textarea>
+                <span id="f-notes-hint" class="field-hint">Do not enter Social Security numbers or sensitive medical records in this general inquiry form.</span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary" data-i18n="btn_submit">Submit Request (Demo)</button>
+                <button type="reset" class="btn btn-outline">Clear Form</button>
+              </div>
+            </form>
+          </div>
+
+          <div id="panel-transit" role="tabpanel" aria-labelledby="tab-transit" class="tab-panel" hidden>
+            <div class="info-callout">
+              <h3>Rural Public Transportation Scheduling</h3>
+              <p>General public riders in all 8 counties (outside the Jackson Urbanized Zone) can schedule rides at least <strong>24 hours in advance</strong>, including medical trips to Jackson, Memphis, and Nashville. Call dispatch directly at <a href="tel:17319895111">(731) 989-5111</a> or <a href="tel:18003726013">(800) 372-6013</a>.</p>
+            </div>
+            <div class="transit-checklist">
+              <div class="check-item"><strong>1. Advance Notice:</strong> Request by 2:00 PM at least one business day ahead.</div>
+              <div class="check-item"><strong>2. Wheelchair &amp; Mobility Lifts:</strong> All SWHRA transit vehicles support ADA accessibility needs.</div>
+              <div class="check-item"><strong>3. Confirmation Call:</strong> Dispatch confirms exact pick-up window by phone once routes are set.</div>
+            </div>
+            <p><a href="#documents" class="btn btn-secondary">View Accessible Transportation Fares Guide</a></p>
+          </div>
+
+          <div id="panel-feedback" role="tabpanel" aria-labelledby="tab-feedback" class="tab-panel" hidden>
+            <div class="info-callout">
+              <h3>Unified Accessible Comments &amp; Concerns Portal</h3>
+              <p>SWHRA's current website maintains <strong>22 separate program-specific Ninja Form pages</strong> for Comments or Concerns. Our redesigned architecture consolidates all 22 into one accessible, program-routed form with automatic department routing, confirmation receipts, and screen-reader-friendly validation — cutting staff maintenance while preserving every existing URL via 301 redirects.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="documents" aria-labelledby="docs-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="docs_eyebrow">HTML-First + Tagged WCAG 2.1 AA PDFs</p>
+          <h2 id="docs-heading" data-i18n="docs_title">Accessible Document &amp; Form Library</h2>
+          <p class="section-desc" data-i18n="docs_desc">
+            Every active SWHRA document (~100 PDFs in scope) is converted to a mobile-friendly accessible HTML webpage where appropriate or fully remediated as a tagged, reading-order-verified PDF/UA &amp; WCAG 2.1 AA document.
+          </p>
+        </div>
+
+        <div class="table-wrap" role="region" aria-label="Accessible SWHRA document library" tabindex="0">
+          <table class="doc-table">
+            <caption class="sr-only">Sample remediated SWHRA public documents with HTML and tagged PDF formats</caption>
+            <thead>
+              <tr>
+                <th scope="col">Document Title</th>
+                <th scope="col">Program Area</th>
+                <th scope="col">Format &amp; Remediation</th>
+                <th scope="col">WCAG 2.1 AA Status</th>
+                <th scope="col">Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>LIHEAP Energy Assistance Eligibility &amp; Application Checklist</strong></td>
+                <td>Energy Assistance</td>
+                <td>Accessible HTML + Tagged PDF (142 KB)</td>
+                <td><span class="status-pass">Verified AA</span></td>
+                <td><button type="button" class="btn-link doc-preview-btn" data-doc="liheap">Read Accessible HTML</button></td>
+              </tr>
+              <tr>
+                <td><strong>Rural Public Transportation Fares &amp; Medical Trip Schedule</strong></td>
+                <td>Transportation</td>
+                <td>Accessible HTML Table + Tagged PDF (98 KB)</td>
+                <td><span class="status-pass">Verified AA</span></td>
+                <td><button type="button" class="btn-link doc-preview-btn" data-doc="fares">Read Accessible HTML</button></td>
+              </tr>
+              <tr>
+                <td><strong>Title VI Civil Rights Notice (English &amp; Español)</strong></td>
+                <td>Agency Compliance</td>
+                <td>Bilingual HTML + Tagged PDF (84 KB)</td>
+                <td><span class="status-pass">Verified AA</span></td>
+                <td><button type="button" class="btn-link doc-preview-btn" data-doc="title6">Read Accessible HTML</button></td>
+              </tr>
+              <tr>
+                <td><strong>Head Start Enrollment &amp; Health Requirements Packet</strong></td>
+                <td>Head Start</td>
+                <td>Accessible HTML Form + Tagged PDF (210 KB)</td>
+                <td><span class="status-pass">Verified AA</span></td>
+                <td><button type="button" class="btn-link doc-preview-btn" data-doc="headstart">Read Accessible HTML</button></td>
+              </tr>
+              <tr>
+                <td><strong>Governing Board Public Notice &amp; Meeting Minutes Archive</strong></td>
+                <td>Governance</td>
+                <td>Tagged PDF/UA with Bookmarks (165 KB)</td>
+                <td><span class="status-pass">Verified AA</span></td>
+                <td><button type="button" class="btn-link doc-preview-btn" data-doc="board">Read Accessible HTML</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="cms-preview" aria-labelledby="cms-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="cms_eyebrow">Built for SWHRA Staff (Addendum Q40 &amp; Q43)</p>
+          <h2 id="cms-heading" data-i18n="cms_title">Role-Based CMS with Pre-Publish Accessibility Guardrails</h2>
+          <p class="section-desc" data-i18n="cms_desc">
+            Designed for SWHRA's 2–3 core administrators and department editors so new announcements, pages, and documents are automatically checked for WCAG 2.1 AA compliance before publishing. Try editing the sample announcement below to see the live guardrails work.
+          </p>
+        </div>
+
+        <div class="cms-grid">
+          <div class="cms-editor-card">
+            <div class="cms-topbar">
+              <span class="role-badge">Role: Agency Admin / Editor</span>
+              <span class="cms-status" id="cms-overall-status">Ready to Publish</span>
+            </div>
+            <div class="field">
+              <label for="cms-title">Announcement Heading (H2)</label>
+              <input type="text" id="cms-title" value="Winter LIHEAP Energy Assistance Hours Updated for January 2027">
+            </div>
+            <div class="field">
+              <label for="cms-body">Announcement Body Copy</label>
+              <textarea id="cms-body" rows="4">Regular LIHEAP utility assistance applications are accepted Monday through Thursday at all eight Southwest HRA Community Service Centers. Review eligibility guidelines or call (731) 989-5111 for scheduling.</textarea>
+            </div>
+            <div class="field">
+              <label for="cms-alt">Featured Image Alternative Text (Required)</label>
+              <input type="text" id="cms-alt" value="SWHRA caseworker reviewing utility assistance checklist with a Chester County resident">
+            </div>
+            <div class="field">
+              <label for="cms-link-text">Call-to-Action Link Label</label>
+              <input type="text" id="cms-link-text" value="View LIHEAP eligibility requirements and county office hours">
+              <span class="field-hint">Tip: Try changing this to "click here" or clearing the alt text above to see the guardrail block publishing!</span>
+            </div>
+          </div>
+
+          <aside class="cms-checks-card" aria-labelledby="guardrail-heading">
+            <h3 id="guardrail-heading">Live Pre-Publish WCAG 2.1 AA Gate</h3>
+            <p class="field-hint">Enforces accessibility before content goes live — no third-party overlay needed.</p>
+            <ul id="cms-checklist" class="guardrail-list" aria-live="polite"></ul>
+            <div class="cms-roles-box">
+              <h4>Role-Based Access Control</h4>
+              <ul>
+                <li><strong>2–3 Agency Admins:</strong> Full publishing, user roles, redirects, audit logs, and backups.</li>
+                <li><strong>Department Editors:</strong> Draft program updates &amp; notices; gated by pre-publish accessibility checks.</li>
+                <li><strong>Reviewers:</strong> Preview staging drafts with built-in contrast &amp; heading-outline inspector.</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="notices" aria-labelledby="notices-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Transparency &amp; Careers</p>
+          <h2 id="notices-heading">Public Notices, Governing Board &amp; Employment</h2>
+        </div>
+        <div class="three-col-grid">
+          <article class="info-card">
+            <h3>Public Notices &amp; Solicitations</h3>
+            <p>Accessible postings for RFPs, invitations to bid, public hearings, and procurement addenda — published as searchable HTML alongside tagged PDFs.</p>
+            <p class="meta-line">Current Active Notice: Website Design, Development &amp; Accessibility Compliance RFP</p>
+          </article>
+          <article class="info-card">
+            <h3>Governing Board &amp; Accountability</h3>
+            <p>Board meeting schedules, agendas, minutes, annual reports, and Title VI civil rights documentation organized chronologically with accessible navigation.</p>
+            <p class="meta-line">Serving 8 core counties across Southwest Tennessee</p>
+          </article>
+          <article class="info-card">
+            <h3>Employment Opportunities</h3>
+            <p>Browse open positions across Head Start, Rural Public Transportation, Nutrition, and Community Service Centers with accessible online job applications.</p>
+            <p class="meta-line">Equal Opportunity Employer · Employee Portal Access</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="doc-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="doc-modal-title" hidden>
+    <div class="modal-box">
+      <div class="modal-header">
+        <h2 id="doc-modal-title">Document Preview</h2>
+        <button type="button" id="doc-modal-close" class="a11y-btn" aria-label="Close document preview">Close ✕</button>
+      </div>
+      <div id="doc-modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>Southwest Human Resource Agency</h2>
+        <p>Central Office: 1527 White Avenue, P.O. Box 264, Henderson, TN 38340</p>
+        <p>Phone: <a href="tel:17319895111">(731) 989-5111</a> · Toll-Free: <a href="tel:18003726013">(800) 372-6013</a> · Fax: (731) 989-3095</p>
+      </div>
+      <div>
+        <h3 data-i18n="title6_heading">Title VI Civil Rights Notice</h3>
+        <p class="small-text" data-i18n="title6_text">
+          No person will, on the grounds of race, color, or national origin, be excluded from participation in, be denied benefit of, or be subjected to discrimination under any program or activity receiving federal financial assistance (Title VI, Civil Rights Act of 1964).
+        </p>
+      </div>
+      <div>
+        <h3>Accessibility Commitment</h3>
+        <p class="small-text">
+          This prototype is engineered from the ground up to meet WCAG 2.1 Level AA and ADA Title II standards without third-party overlays. Built by <strong>DynamicDuo LLC</strong> for SWHRA proposal evaluation.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
