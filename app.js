@@ -88,10 +88,21 @@
     });
   });
 
+  var a11yToggle = document.getElementById("a11y-panel-toggle");
+  var a11yBar = document.querySelector(".a11y-bar");
+  if (a11yToggle && a11yBar) {
+    a11yToggle.addEventListener("click", function () {
+      a11yToggle.setAttribute("aria-expanded", String(a11yBar.classList.toggle("a11y-open")));
+    });
+  }
+
   var navToggle = document.getElementById("nav-toggle");
   var primaryNav = document.getElementById("primary-nav");
   navToggle.addEventListener("click", function () {
-    navToggle.setAttribute("aria-expanded", String(primaryNav.classList.toggle("open")));
+    var open = primaryNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", String(open));
+    var lbl = navToggle.querySelector("[data-i18n]") || navToggle;
+    lbl.textContent = open ? "\u00d7 Close" : (document.documentElement.lang === "es" ? "Men\u00fa" : "Menu");
   });
 
   var activeCounty = "all";

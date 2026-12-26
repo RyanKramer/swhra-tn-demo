@@ -19,12 +19,13 @@
         <span class="badge-pill" aria-hidden="true">WCAG 2.1 AA</span>
         <span data-i18n="proto_note">Live Accessible Prototype for SWHRA — Built by DynamicDuo LLC</span>
       </div>
-      <div class="a11y-controls" role="group" aria-label="Display and language preferences">
+      <button type="button" class="a11y-panel-toggle" id="a11y-panel-toggle" aria-expanded="false" aria-controls="a11y-controls"><span aria-hidden="true">Aa</span> Display &amp; language</button>
+      <div class="a11y-controls" id="a11y-controls" role="group" aria-label="Display and language preferences">
         <div class="control-group" role="group" aria-label="Text size">
           <span class="control-label" data-i18n="text_size">Text:</span>
           <button type="button" class="a11y-btn" data-size="100" aria-pressed="true" aria-label="Normal text size">A</button>
-          <button type="button" class="a11y-btn" data-size="112" aria-pressed="false" aria-label="Large text size">A+</button>
-          <button type="button" class="a11y-btn" data-size="125" aria-pressed="false" aria-label="Extra large text size">A++</button>
+          <button type="button" class="a11y-btn" data-size="112" aria-pressed="false" aria-label="A+ Large text size">A+</button>
+          <button type="button" class="a11y-btn" data-size="125" aria-pressed="false" aria-label="A++ Extra large text size">A++</button>
         </div>
         <button type="button" id="toggle-contrast" class="a11y-btn" aria-pressed="false" data-i18n="high_contrast">High Contrast</button>
         <button type="button" id="toggle-motion" class="a11y-btn" aria-pressed="false" data-i18n="reduce_motion">Reduce Motion</button>
@@ -38,7 +39,7 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="Southwest Human Resource Agency Home">
+      <a href="#top" class="brand">
         <span class="brand-mark" aria-hidden="true">
           <svg width="38" height="38" viewBox="0 0 38 38" fill="none" focusable="false">
             <rect width="38" height="38" rx="9" fill="#1B4332"/>
